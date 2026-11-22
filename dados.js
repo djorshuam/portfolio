@@ -3,14 +3,12 @@ var EXPERIENCIA = [
   {
     cargo: 'Analista de Dados Sênior', empresa: 'Hapvida', inicio: '2025-07', fim: 'atual', quando: 'jul/2025 até hoje',
     bullets: [
-      'Consultas SQL avançadas (CTEs, window functions) no Data Lake corporativo, dando suporte a análises de outras áreas.',
-      'Manutenção e evolução de dashboards no Power BI Service (DAX, Power Query).',
-      'Colaborei na construção de 5 sistemas de automação em larga escala em servidores Linux e Docker, com disponibilidade 24h.',
-      'Coordeno uma equipe de analistas, direcionando demandas e dando suporte técnico nas atividades mais complexas.',
-      'Modelo de Machine Learning para predição de respostas a NIPs (Notificações de Intermediação Preliminar) da ANS.',
-      'ETL em Python e Power Automate integrando APIs corporativas (Salesforce, Azure DevOps) e Pentaho.',
-      'Aplicação Streamlit para consulta filtrada ao Data Lake e envio automático de relatórios via WhatsApp.',
-      'Mapeamento de processos em BPMN no Camunda, em ambiente regulado pela ANS e com governança de dados sensíveis (LGPD).'
+      'Projetos e Transformação (mar/2026 até hoje): especialista de BI e dados num time de 4, elo entre vários times da diretoria. Recebo as demandas, alinho expectativas com os solicitantes e conduzo cerca de 3 entregas em paralelo no Azure DevOps, com apoio de IA (Claude Code).',
+      'Projetos e Transformação: o carro-chefe é o cockpit de gestão hospitalar em Power BI; também o classificador com RAG, o painel de gestão comercial e a plataforma interna de publicação de páginas (veja Projetos). Proponho e fomento aplicações internas junto à equipe.',
+      'Governança de TI (jan a mar/2026): painéis em Power BI, automações com n8n, bot de WhatsApp e uma aplicação em Node que extraía dados de planilha no SharePoint e montava apresentação.',
+      'Gerência de Riscos, Melhoria Contínua (jul/2025 a jan/2026): 5 robôs de extração em Python, em Linux e Docker, com disponibilidade 24h (desativados com a dissolução do time em jan/2026), SQL avançado (CTEs, window functions) no Data Lake e dashboards no Power BI Service (DAX, Power Query).',
+      'Gerência de Riscos: modelo de Machine Learning para predição de respostas a NIPs da ANS, aplicação Streamlit, relatórios de Supply Chain e envio de relatórios por WhatsApp; ETL em Python e Power Automate integrando Salesforce, Azure DevOps e Pentaho.',
+      'Em todas as fases: mapeamento AS-IS e TO-BE em BPMN no Camunda, com reuniões com várias áreas, em ambiente regulado pela ANS (LGPD). Até jan/2026 coordenei analistas de forma indireta.'
     ],
     tags: ['SQL', 'Data Lake Oracle', 'Power BI', 'Python', 'Docker', 'Linux', 'Machine Learning', 'Camunda']
   },
@@ -40,12 +38,12 @@ var EXPERIENCIA = [
 
 var PROJETOS = [
   {
-    nome: 'Modernização de painel comercial legado', tipo: 'corporativo', status: 'em produção', destaque: true,
-    resumo: 'Um painel que era um único HTML de ~26 mil linhas, com todos os dados embutidos em JavaScript, virou uma aplicação self-hosted com backend e banco.',
+    nome: 'Painel de gestão comercial do piloto da diretoria', tipo: 'corporativo', status: 'em distribuição', destaque: true,
+    resumo: 'Construí do zero, a partir de um HTML único de ~26 mil linhas com todos os dados embutidos em JavaScript, uma aplicação self-hosted com backend e banco. Depois entreguei a manutenção a dois colegas.',
     bullets: [
       'Cada estrutura embutida virou tabela relacional, com migrações SQL versionadas e testadas em homologação.',
       'JWT e bcrypt com papéis (RBAC), SSO Microsoft Entra ID e levantamento LGPD documentado.',
-      'Spec-Driven Development: mais de 40 features especificadas antes do código. Sou o principal contribuidor num time de 5.'
+      'Spec-Driven Development: 54 features especificadas antes do código. Sou o principal contribuidor (155 de 462 commits) num time de 5.'
     ],
     stack: ['Node.js', 'Express', 'PostgreSQL', 'MinIO', 'Docker Compose', 'Entra ID']
   },
@@ -78,6 +76,11 @@ var PROJETOS = [
     nome: 'Stack de automação e portal de aplicações', tipo: 'corporativo', status: 'em produção',
     resumo: 'Automação orquestrada por n8n com Redis, FastAPI, bots de WhatsApp e LLM local, e um reverse proxy nginx que publica as aplicações internas num só domínio.',
     stack: ['n8n', 'Redis', 'FastAPI', 'Ollama', 'nginx']
+  },
+  {
+    nome: 'Plataforma de publicação de páginas HTML', tipo: 'corporativo', status: 'entregue',
+    resumo: 'Criada com Claude Code: site estático em NGINX com painel de arquivos em Docker, para os times publicarem páginas pelo navegador, sem SSH nem pipeline. Pasta por time, login Microsoft, aprovação de publicação, backup diário e testes E2E.',
+    stack: ['NGINX', 'Docker', 'Entra ID', 'Playwright']
   },
   {
     nome: 'Congrega App', tipo: 'pessoal', status: 'em produção',
